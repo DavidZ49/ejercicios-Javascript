@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 7</title>
+  </head>
+  <body>
+    <header>
+      <button id="boton">Esconder</button>
+      <p id="resultado">
+        Hola soy un texto que quiere esconderse, pulsa el boton para esconderme
+      </p>
+    </header>
+    <script>
+      let boton = document.getElementById("boton");
+      let resultado = document.getElementById("resultado");
+      let visible = true;
+      boton.addEventListener("click", hacerInvisible);
+      function hacerInvisible() {
+        if (visible) {
+          resultado.style.display = "none";
+          boton.innerHTML = "Mostrar";
+          visible = false;
+        } else {
+          resultado.style.display = "block";
+          boton.innerHTML = "Esconder";
+          visible = true;
+        }
+      }
+    </script>
+  </body>
+</html>

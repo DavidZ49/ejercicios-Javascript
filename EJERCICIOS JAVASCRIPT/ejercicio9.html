@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 9</title>
+  </head>
+  <body>
+    <header>
+      <button id="boton">Añadir</button>
+      <input type="text" id="texto">
+      <ul id="lista"></ul>
+    </header>
+    <script>
+       const input = document.getElementById("texto");
+       let boton = document.getElementById("boton");
+       boton.addEventListener("click", añadirLista);
+       function añadirLista() {
+        const lista = document.getElementById("lista")
+        const texto = input.value
+        lista.innerHTML = lista.innerHTML + "<li>" + texto + "</li>"
+        input.value = ""
+      }
+    </script>
+  </body>
+</html>

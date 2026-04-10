@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 8</title>
+  </head>
+  <body>
+    <header>
+      <button id="boton">X</button>
+      <img src="https://picsum.photos/200/150?random" alt="" id="foto">
+    </header>
+    <script>
+      
+      let boton = document.getElementById("boton");
+      let contador = 0
+      boton.addEventListener("click", cambiarImagenes);
+      function cambiarImagenes() {
+        const img = document.getElementById("foto");
+        contador++
+        img.src = `https://picsum.photos/200/150?random=${contador}`
+      }
+    </script>
+  </body>
+</html>

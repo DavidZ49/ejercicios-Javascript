@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 10</title>
+    <style>
+      .circulo {
+        border-radius: 50%;
+        height: 50px;
+        width: 50px;
+        background-color: #c9c3c3;
+        margin: 10px;
+      }
+    </style>
+</head>
+<body>
+    <header>
+      <div id="rojo" class="circulo"></div>
+      <div id="amarillo" class="circulo"></div>
+      <div id="verde" class="circulo"></div>
+      <button id="boton">Siguiente</button>
+    </header>
+    <script>
+    let estado = 0;
+    boton.addEventListener("click", cambiarSemaforo);
+    function cambiarSemaforo() {
+    estado++
+
+    if (estado === 1) {
+        rojo.style.backgroundColor = "red";
+        rojo.style.opacity = "1";
+        amarillo.style.backgroundColor = "#c9c3c3";
+        verde.style.backgroundColor = "#c9c3c3";
+    }
+    if (estado === 3) {
+          amarillo.style.backgroundColor = "yellow";
+          amarillo.style.opacity = "1";
+          verde.style.backgroundColor = "#c9c3c3";
+          rojo.style.backgroundColor = "#c9c3c3";
+        }
+
+    if (estado === 2) {
+          verde.style.backgroundColor = "green";
+          verde.style.opacity = "1";
+          rojo.style.backgroundColor = "#c9c3c3";
+          amarillo.style.backgroundColor = "#c9c3c3";
+        }
+        estado = (estado + 1) % 3
+    }
+    </script>
+    
+
+
+</body>
+</html>
